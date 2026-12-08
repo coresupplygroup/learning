@@ -1,25 +1,145 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-palette="industry-fashion">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deepak's Website</title>
-    <style>
-        body { font-family: Arial, sans-serif; text-align: center; padding: 50px; background-color: #f4f4f9; }
-        h1 { color: #2c3e50; }
-        p { color: #555; font-size: 18px; }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deepak Fashion | Women's wear</title>
+  <meta name="description" content="Explore lawn suits, kurtas and abayas at Deepak Fashion. Ask us about current designs, sizes and prices on WhatsApp.">
+  <meta property="og:title" content="Deepak Fashion">
+  <meta property="og:description" content="Women's lawn suits, kurtas and abayas. Browse styles and contact us on WhatsApp.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Welcome to Deepak's Website</h1>
-    <p>Yeh website cloud (GitHub Codespaces) se banayi gayi hai!</p>
-    <a href="https://wa.me/923492226188" 
-       target="_blank" 
-       style="display: inline-block; margin-top: 20px; padding: 12px 24px; background-color: #25D366; color: white; text-decoration: none; border-radius: 8px; font-weight: bold;">
-       WhatsApp par Message Karein (0349-2226188)
-    </a>
+  <a class="skip-link" href="#main">Skip to content</a>
 
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Deepak Fashion</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="shop.html">Shop</a>
+        <a class="btn" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div>
+          <p class="eyebrow">DEEPAK FASHION · WOMEN'S COLLECTION</p>
+          <h1>Everyday elegance, made for you.</h1>
+          <p class="lead">Discover lawn suits, kurtas and abayas for everyday wear and special moments. Ask us directly about current styles, sizes and prices.</p>
+          <div class="btn-row">
+            <a class="btn" href="shop.html">Explore the collection</a>
+            <a class="btn btn--outline" href="https://wa.me/923492226188" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+          </div>
+        </div>
+        <div class="hero__panel" aria-hidden="true">
+          <div class="hero__art">
+            <span class="hero__art-kicker">A little more</span>
+            <span class="hero__art-title">Style<br>in every<br>detail</span>
+            <span class="hero__art-mark">DF</span>
+          </div>
+          <span class="hero__caption">LAWN · KURTAS · ABAYAS</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="categories">
+      <div class="container">
+        <p class="eyebrow">FIND YOUR STYLE</p>
+        <h2>Shop by category</h2>
+        <div class="grid grid--3">
+          <a class="category" href="shop.html#lawn">
+            <div class="category__img category__img--lawn" aria-hidden="true"><span>01</span></div>
+            <h3>Lawn</h3>
+            <p>Explore printed and embroidered lawn styles.</p>
+          </a>
+          <a class="category" href="shop.html#kurtas">
+            <div class="category__img category__img--kurtas" aria-hidden="true"><span>02</span></div>
+            <h3>Kurtas</h3>
+            <p>Browse classic straight and A-line looks.</p>
+          </a>
+          <a class="category" href="shop.html#abayas">
+            <div class="category__img category__img--abayas" aria-hidden="true"><span>03</span></div>
+            <h3>Abayas</h3>
+            <p>Discover elegant open and closed styles.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">A WARDROBE FOR EVERY DAY</p>
+          <h2>Find pieces that feel like you.</h2>
+          <p>Deepak Fashion brings together women's lawn, kurtas and abayas. Browse the styles, then message us to check current availability, sizes and pricing.</p>
+          <a class="btn btn--outline" href="about.html">About Deepak Fashion</a>
+        </div>
+        <ul class="facts">
+          <li><strong>Three collections</strong><br>Lawn, kurtas and abayas.</li>
+          <li><strong>Personal enquiries</strong><br>Ask us about designs, sizes and prices.</li>
+          <li><strong>Direct contact</strong><br>Chat with us on WhatsApp: 0349-2226188.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <p class="eyebrow">SIMPLE AND PERSONAL</p>
+        <h2>How to order</h2>
+        <ol class="steps steps--3">
+          <li><h3>Choose a style</h3><p>Browse the collection and pick the piece you like.</p></li>
+          <li><h3>Send us a message</h3><p>Tell us the item and size you are interested in on WhatsApp.</p></li>
+          <li><h3>Confirm the details</h3><p>We will help you check availability and confirm the price.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2>Need help choosing a style?</h2>
+        <a class="btn" href="contact.html">Get in touch</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html">Deepak Fashion</a>
+          <p>Women's lawn, kurtas and abayas.</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="tel:+923492226188">0349-2226188</a></li>
+            <li><a href="https://wa.me/923492226188" target="_blank" rel="noopener noreferrer">WhatsApp us</a></li>
+          </ul>
+        </div>
+      </div>
+      <a class="btn whatsapp-button" href="https://wa.me/923492226188" target="_blank" rel="noopener noreferrer">WhatsApp (0349-2226188)</a>
+      <p class="footer-bottom">&copy; <span id="year">2026</span> Deepak Fashion. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
- 
